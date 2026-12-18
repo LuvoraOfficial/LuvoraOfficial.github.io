@@ -3711,16 +3711,6 @@ const birthdayVideoUpload = document.querySelector(
 if (birthdayVideoUpload) {
   birthdayVideoUpload.hidden = true;
 }
-
-
-// Hide Back to Edit button on the paid final surprise link.
-const backToEditButton = document.getElementById(
-  "backToEditButton"
-);
-
-if (backToEditButton) {
-  backToEditButton.hidden = true;
-}
 }
 
    // Customer information
