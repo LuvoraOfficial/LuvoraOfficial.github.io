@@ -1725,7 +1725,7 @@ body.preview-mode .preview-actions {
   display: flex;
 }
 
-#backToEditButton,
+
 #previewCreateButton {
   padding: 13px 22px;
   border: 1px solid rgba(255, 255, 255, 0.18);
@@ -1740,7 +1740,7 @@ body.preview-mode .preview-actions {
     background 0.25s ease;
 }
 
-#backToEditButton:hover,
+
 #previewCreateButton:hover {
   transform: translateY(-2px);
   background: rgba(255, 255, 255, 0.18);
@@ -1756,7 +1756,7 @@ body.preview-mode .preview-actions {
     width: 100%;
   }
 
-  #backToEditButton,
+ 
   #previewCreateButton {
     width: 100%;
   }
@@ -14050,7 +14050,6 @@ html body #finalSurprise #previewActions.show {
   animation: finalButtonsPopup .8s cubic-bezier(.2,.8,.2,1) both;
 }
 
-#finalSurprise #backToEditButton,
 #finalSurprise #previewCreateButton {
   min-width: 190px;
   min-height: 52px;
@@ -14082,7 +14081,7 @@ html body #finalSurprise #previewActions.show {
   transition: .35s ease;
 }
 
-#finalSurprise #backToEditButton:hover,
+
 #finalSurprise #previewCreateButton:hover {
   transform: translateY(-5px);
   box-shadow: 0 12px 30px rgba(241,193,142,.25);
@@ -14142,7 +14141,7 @@ html body #finalSurprise #previewActions.show {
     gap: 13px;
   }
 
-  #finalSurprise #backToEditButton,
+
   #finalSurprise #previewCreateButton {
     width: 100%;
     max-width: 280px;
